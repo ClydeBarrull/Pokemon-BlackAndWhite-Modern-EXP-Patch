@@ -22,8 +22,8 @@ NOTABLE FEATURES :
 
 BUG FIXES :
 1.1 :
-    - Laggy inputs and slow bag menu once the new multi exp is obtained is fixed.
-    - A certain dialogue was making no sense anymore due to a reward being changed, it's now fixed.
+Laggy inputs and slow bag menu once the new multi exp is obtained is fixed.
+A certain dialogue was making no sense anymore due to a reward being changed, it's now fixed.
 
 
 FR - v.1.0
@@ -38,7 +38,7 @@ FONCTIONNALITÉS PRINCIPALES :
 
 BUG CORRIGÉS :
 1.1 :
-    - Correction du menu du sac qui était ralenti une fois le nouveau multi-exp obtenu.
-    - Correction d'un dialogue qui parlait toujours du multi-exp, tandis que la récompense est désormais différente.
+Correction du menu du sac qui était ralenti une fois le nouveau multi-exp obtenu.
+Correction d'un dialogue qui parlait toujours du multi-exp, tandis que la récompense est désormais différente.
 
 
