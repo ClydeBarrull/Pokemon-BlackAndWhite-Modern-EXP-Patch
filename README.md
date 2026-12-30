@@ -10,13 +10,20 @@ Ce patch vise à refondre le système d'exp du jeu pour s'aligner sur les jeux P
 Vous pouvez l'appliquer en utilisant delta patcher (Lien github : https://github.com/marco-calautti/DeltaPatcher) sur une rom US ou EU du jeu, en fonction de la langue que vous voulez et de la rom obtenue LÉGALEMENT que vous possédez. Mieux vaut patcher le jeu avant de créer votre sauvegarde.
 
 
-EN - v.1.0
+EN - v.1.1
 
 NOTABLE FEATURES :
 - (Always active) Catching now rewards the same exp amount as KOing a Pokémon. On par with gen6+.
 - (Optional) Adds gen 7+ exp system through a toggleable exp share item, which is now a key item, available at the same time as the CUT HM.
 - When exp share is toggled, catch exp is also shared in the same manner.
 - The vanilla drops for the two original exp shares are replaced with little rewards instead.
+- A few dialogues are added to make the inclusion natural !
+- Patch version is explicited on the main menu screen, next to the credits.
+
+BUG FIXES :
+1.1 :
+    - Laggy inputs and slow bag menu once the new multi exp is obtained is fixed.
+    - A certain dialogue was making no sense anymore due to a reward being changed, it's now fixed.
 
 
 FR - v.1.0
@@ -26,3 +33,12 @@ FONCTIONNALITÉS PRINCIPALES :
 - (Optionnel) Ajoute le système d'exp de la gen7+ via un multi-exp activable, dans la poche des items clés, dispo en même temps que la CS Coupe.
 - Quand le multi-exp est activé, l'exp des captures est partagée de la même manière.
 - Les multi-exps du jeu de base ont étés remplacés par des petites récompenses à la place.
+- Quelques dialogues sont ajoutés pour rendre l'inclusion naturelle !
+- La version du patch appliqué est visible sur le menu principal, à côté des crédits.
+
+BUG CORRIGÉS :
+1.1 :
+    - Correction du menu du sac qui était ralenti une fois le nouveau multi-exp obtenu.
+    - Correction d'un dialogue qui parlait toujours du multi-exp, tandis que la récompense est désormais différente.
+
+
